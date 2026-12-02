@@ -1,5 +1,7 @@
 # wtf.terminal
 
+> **Archived / Consolidated:** Session context recall, live statusline briefs (`x-harness sitrep`), and unified cross-harness handoffs (`x-harness handoff`) now live in [**`dupe-com/x-harness`**](https://github.com/dupe-com/x-harness) ([x-harness.dev](https://x-harness.dev)). This repo is kept read-only for reference.
+
 Context recall for terminal sessions. Type `?` to remember what you were doing.
 
 ```
